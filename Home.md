@@ -1,1 +1,4 @@
-Welcome to the Quark2d wiki!
+# Quark2d
+
+## Pages:
+* [Documentation](https://github.com/fominvic81/Quark2d/wiki/Documentation)

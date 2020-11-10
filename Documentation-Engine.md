@@ -6,7 +6,6 @@
 * \[options\]: _`Object`_
     * \[world\]: _`Composite`_
     * \[gravity\]: _`Vector`_
-    * \[runner\]: _`Runner`_
 
 #### Example:
     let engine = new Engine({
@@ -18,7 +17,7 @@
 ### update(timestamp)
 
 #### Description:
-Moves engine forward in time by 10 seconds
+Moves engine forward in time by timestamp.delta
 
 #### Params:
 * timestamp: `Object`

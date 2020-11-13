@@ -147,19 +147,6 @@ Triggered after engine update and solving, and gives all pairs which ended colli
 * event: _`Object`_
     * pairs: _`Array`_
 
----
-
-### Usage:
-    engine.events.on('event name', callback);
-
----
-
-### Example:
-    engine.events.on('before-update', (event) => {
-        console.log(event.timestamp.delta)
-    });
-
-
 
 
 

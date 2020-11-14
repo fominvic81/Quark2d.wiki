@@ -1,6 +1,10 @@
 # Engine
 
 ---
+## Description:
+The engine is a controller that manages the simulation of the world
+
+---
 
 ## Constructor
 #### Params:

@@ -49,9 +49,9 @@ Renders world. Step should be called every time the scene changes
 Triggered before rendering
 
 #### Params:
-* event: Object
-    * render: Render
-    * timestamp: Object
+* event: _`Object`_
+    * render: _`Render`_
+    * timestamp: _`Object`_
 
 ---
 
@@ -61,9 +61,9 @@ Triggered before rendering
 Triggered after rendering
 
 #### Params:
-* event: Object
-    * render: Render
-    * timestamp: Object
+* event: _`Object`_
+    * render: _`Render`_
+    * timestamp: _`Object`_
 
 
 

@@ -1,19 +1,19 @@
 # Events
 ---
 
-## Description:
+## Description
 The Events is a module contains methods to trigger and listen events.
 
 ---
 
-## Usage:
+## Usage
 
     events.trigger('event name', args[]);
     events.on('event name', callback);
 
 ---
 
-## Example:
+## Example
 
     // Create Events class
     let events = new Events();
@@ -37,10 +37,10 @@ The Events is a module contains methods to trigger and listen events.
 
 ### on(name, callback)
 
-#### Description:
+#### Description
 Subscribes the callback function to the trigger function of the same name
 
-#### Params:
+#### Params
 * name: _`String`_
 * callback: _`Function`_
 
@@ -48,10 +48,10 @@ Subscribes the callback function to the trigger function of the same name
 
 ### trigger(name, args[]);
 
-#### Description:
+#### Description
 Calls all the callbacks which subscribed to the given name
 
-#### Params:
+#### Params
 * name: _`String`_
 * args: _`Array`_
 

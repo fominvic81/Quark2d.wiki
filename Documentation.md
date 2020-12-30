@@ -4,7 +4,7 @@
 * [Runner](https://github.com/fominvic81/Quark2d/wiki/Runner-documentation)
 * [Events](https://github.com/fominvic81/Quark2d/wiki/Events-documentation)
 * [Render](https://github.com/fominvic81/Quark2d/wiki/Render-documentation)
-* Shapes:
+* [Shapes](https://github.com/fominvic81/Quark2d/wiki/Shapes-documentation)
     * [Circle]() TODO
     * [Convex]() TODO
     * [AAB]() TODO

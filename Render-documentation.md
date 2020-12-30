@@ -11,11 +11,13 @@ The render is a module, that provides methods of rendering world, based on HTML5
 * \[options\]: _`Object`_
     * \[element\]: _`HTMLElement`_
     * \[canvas\]: _`HTMLCanvas`_
+    * \[backgroundColor\]: _`Color`_
     * \[showBodies\]: _`Boolean`_
     * \[showConstraints\]: _`Boolean`_
     * \[showAngleIndicator\]: _`Boolean`_
-    * \[showCollisions\]: _`Boolean`_
     * \[showSleeping\]: _`Boolean`_
+    * \[showRadius\]: _`Boolean`_
+    * \[showCollisions\]: _`Boolean`_
     * \[showNormals\]: _`Boolean`_
     * \[showBounds\]: _`Boolean`_
     * \[showPositionImpulses\]: _`Boolean`_
@@ -24,6 +26,7 @@ The render is a module, that provides methods of rendering world, based on HTML5
     * \[showBroadphaseGrid\]: _`Boolean`_
     * \[showPositions\]: _`Boolean`_
     * \[showConstraintBounds\]: _`Boolean`_
+    * \[showVertexIds\]: _`Boolean`_
     * \[showStatus\]: _`Boolean`_
 
 ---

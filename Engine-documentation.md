@@ -11,6 +11,11 @@ The engine is a controller that manages the simulation of the world
 * \[options\]: _`Object`_
     * \[world\]: _`Composite`_
     * \[gravity\]: _`Vector`_
+    * \[broadphase\]: _`Broadphase`_
+    * \[midphase\]: _`Midphase`_
+    * \[narrowphase\]: _`Narrowphase`_
+    * \[solver\]: _`Solver`_
+    * \[sleeping\]: _`Sleeping`_
 
 #### Example:
     let engine = new Engine({

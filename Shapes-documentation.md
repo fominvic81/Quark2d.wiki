@@ -1,11 +1,11 @@
 # Shapes
 
 ---
-## Description:
+## Description
 Shapes describe collision geometry of body
 
 ## Constructor
-#### Params:
+#### Params
 * \[options\]: _`Object`_
     * \[inertia\]: _`Number`_
     * \[radius\]: _`Number`_
@@ -14,7 +14,7 @@ Shapes describe collision geometry of body
     * \[friction\]: _`Number`_
     * \[frictionStatic\]: _`Number`_
 
-#### Example:
+#### Example
     // Create new Circle shape
     let circleShape = new Circle({
         radius: 0.5,
@@ -26,19 +26,19 @@ Shapes describe collision geometry of body
 
 ### getWorldPosition()
 
-#### Description:
+#### Description
 Returns current position of shape
 
 ---
 
 ### getWorldAngle()
 
-#### Description:
+#### Description
 Returns current angle of shape
 
 ---
 
 ### getBounds()
 
-#### Description:
+#### Description
 Returns current bounds(AABB) of shape

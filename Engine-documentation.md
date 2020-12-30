@@ -1,13 +1,13 @@
 # Engine
 
 ---
-## Description:
+## Description
 The engine is a controller that manages the simulation of the world
 
 ---
 
 ## Constructor
-#### Params:
+#### Params
 * \[options\]: _`Object`_
     * \[world\]: _`Composite`_
     * \[gravity\]: _`Vector`_
@@ -28,16 +28,16 @@ The engine is a controller that manages the simulation of the world
 
 ### update(timestamp)
 
-#### Description:
+#### Description
 Moves engine forward in time by timestamp.delta
 
-#### Params:
-* timestamp: `Object`
-    * delta: `Number`
-    * \[tps\]: `Number`
-    * \[time\]: `Number`
+#### Params
+* timestamp: _`Object`_
+    * delta: _`Number`_
+    * \[tps\]: _`Number`_
+    * \[time\]: _`Number`_
 
-#### Example:
+#### Example
     let lastUpdate = performance.now() / 1000;
 
     function update(){
@@ -66,10 +66,10 @@ Moves engine forward in time by timestamp.delta
 
 ### before-update
 
-#### Description:
+#### Description
 Triggered before engine update
 
-#### Params:
+#### Params
 * event: _`Object`_
     * engine: _`Engine`_
     * timestamp: _`Object`_
@@ -77,10 +77,10 @@ Triggered before engine update
 ---
 
 ### update
-#### Description:
+#### Description
 Triggered during engine update
 
-#### Params:
+#### Params
 * event: _`Object`_
     * engine: _`Engine`_
     * timestamp: _`Object`_
@@ -88,10 +88,10 @@ Triggered during engine update
 ---
 
 ### after-update
-#### Description:
+#### Description
 Triggered after engine update
 
-#### Params:
+#### Params
 * event: _`Object`_
     * engine: _`Engine`_
     * timestamp: _`Object`_
@@ -99,60 +99,60 @@ Triggered after engine update
 ---
 
 ### started-collisions
-#### Description:
+#### Description
 Triggered after engine update but before solving pairs and gives all pairs which started collision in the current engine update
 
-#### Params:
+#### Params
 * event: _`Object`_
     * pairs: _`Array`_
 
 ---
 
 ### active-collisions
-#### Description:
+#### Description
 Triggered after engine update but before solving pairs and gives all pairs which are colliding in the current engine update
 
-#### Params:
+#### Params
 * event: _`Object`_
     * pairs: _`Array`_
 
 ---
 
 ### ended-collisions
-#### Description:
+#### Description
 Triggered after engine update but before solving pairs and gives all pairs which ended collision in the current engine update
 
-#### Params:
+#### Params
 * event: _`Object`_
     * pairs: _`Array`_
 
 ---
 
 ### started-collisions-after-solve
-#### Description:
+#### Description
 Triggered after engine update and solving and gives all pairs which started collision in the current engine update
 
-#### Params:
+#### Params
 * event: _`Object`_
     * pairs: _`Array`_
 
 ---
 
 ### active-collisions-after-solve
-#### Description:
+#### Description
 Triggered after engine update and solving and gives all pairs which are colliding in the current engine update
 
-#### Params:
+#### Params
 * event: _`Object`_
     * pairs: _`Array`_
 
 ---
 
 ### ended-collisions-after-solve
-#### Description:
+#### Description
 Triggered after engine update and solving, and gives all pairs which ended collision in the current engine update
 
-#### Params:
+#### Params
 * event: _`Object`_
     * pairs: _`Array`_
 

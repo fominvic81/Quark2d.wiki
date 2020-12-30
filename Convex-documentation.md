@@ -7,7 +7,7 @@ The convex is a convex polygon [shape](https://github.com/fominvic81/Quark2d/wik
 ---
 
 ## Constructor
-#### Params:
+#### Params
 * \[options\]: _`Object`_
     * \[vertices\]: _`Array`_
 
@@ -23,10 +23,17 @@ The convex is a convex polygon [shape](https://github.com/fominvic81/Quark2d/wik
 
 ## Methods
 
-### getWorldNormals(nonCollinear)
+### getWorldNormals([nonCollinear])
 
 #### Description
-Returns current normals of convex
+Returns current normals of the convex
 
 #### Params
 * nonCollinear: `Boolean`
+
+---
+
+### getWorldVertices()
+
+#### Description
+Returns current vertices of the convex

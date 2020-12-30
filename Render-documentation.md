@@ -1,12 +1,12 @@
 # Render
 
 ---
-## Description:
+## Description
 The render is a module, that provides methods of rendering world, based on HTML5 canvas
 
 ---
 ## Constructor
-#### Params:
+#### Params
 * engene: _`Engine`_
 * \[options\]: _`Object`_
     * element: _`HTMLElement`_
@@ -35,10 +35,10 @@ The render is a module, that provides methods of rendering world, based on HTML5
 
 #### step(timestamp)
 
-#### Description:
+#### Description
 Renders world. Step should be called every time the scene changes
 
-#### Params:
+#### Params
 * timestamp: _`Object`_
     * delta: _`Number`_
 
@@ -48,10 +48,10 @@ Renders world. Step should be called every time the scene changes
 
 ### before-step
 
-#### Description:
+#### Description
 Triggered before rendering
 
-#### Params:
+#### Params
 * event: _`Object`_
     * render: _`Render`_
     * timestamp: _`Object`_
@@ -60,10 +60,10 @@ Triggered before rendering
 
 ### after-step
 
-#### Description:
+#### Description
 Triggered after rendering
 
-#### Params:
+#### Params
 * event: _`Object`_
     * render: _`Render`_
     * timestamp: _`Object`_

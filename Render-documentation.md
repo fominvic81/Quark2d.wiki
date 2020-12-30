@@ -9,7 +9,7 @@ The render is a module, that provides methods of rendering world, based on HTML5
 #### Params:
 * engene: _`Engine`_
 * \[options\]: _`Object`_
-    * \[element\]: _`HTMLElement`_
+    * element: _`HTMLElement`_
     * \[canvas\]: _`HTMLCanvas`_
     * \[backgroundColor\]: _`Color`_
     * \[showBodies\]: _`Boolean`_

@@ -1,11 +1,11 @@
 # Runner
 
-## Description:
+## Description
 The Runner module is an utility which provides a game loop
 
 ---
 
-## Example:
+## Example
     // Create a runner
     const runner = new Runner();
 
@@ -22,11 +22,11 @@ The Runner module is an utility which provides a game loop
     runner.runRender();
 
 ## Constructor
-#### Params:
+#### Params
 * \[options\]: _`Object`_
     * \[tps\]: _`Number`_
 
-#### Example:
+#### Example
     let runner = new Runner({
         tps: 60,
     });
@@ -37,38 +37,38 @@ The Runner module is an utility which provides a game loop
 
 ### run()
 
-#### Description:
+#### Description
 Starts the game loop
 
 ---
 
 ### stop()
 
-#### Description:
+#### Description
 Stops the game loop
 
 ---
 
 ### setTps(tps)
 
-#### Description:
+#### Description
 Sets count of updates per second
 
-#### Params:
+#### Params
 * \[tps\]: _`Number`_
 
 ---
 
 ### runRender()
 
-#### Description:
+#### Description
 Starts the rendering loop
 
 ---
 
 ### stopRender()
 
-#### Description:
+#### Description
 Stops the rendering loop
 
 ---
@@ -77,84 +77,84 @@ Stops the rendering loop
 
 ### before-update
 
-#### Description:
+#### Description
 Triggered before runner update
 
-#### Params:
+#### Params
 * timestamp: _`Object`_
 
 ---
 
 ### update
-#### Description:
+#### Description
 Triggered during runner update
 
-#### Params:
+#### Params
 * timestamp: _`Object`_
 
 ---
 
 ### after-update
-#### Description:
+#### Description
 Triggered after runner update
 
-#### Params:
+#### Params
 * timestamp: _`Object`_
 
 ---
 
 ### before-tick
 
-#### Description:
+#### Description
 Triggered before runner tick
 
-#### Params:
+#### Params
 * timestamp: _`Object`_
 
 ---
 
 ### tick
-#### Description:
+#### Description
 Triggered during runner tick and before runner update
 
-#### Params:
+#### Params
 * timestamp: _`Object`_
 
 ---
 
 ### after-tick
-#### Description:
+#### Description
 Triggered after runner tick and update
 
-#### Params:
+#### Params
 * timestamp: _`Object`_
 
 ---
 
 ### before-render
 
-#### Description:
+#### Description
 Triggered before rendering
 
-#### Params:
+#### Params
 * timestamp: _`Object`_
 
 ---
 
 ### render
-#### Description:
+#### Description
 Triggered during rendering
 
-#### Params:
+#### Params
 * timestamp: _`Object`_
 
 ---
 
 ### after-render
-#### Description:
+#### Description
 Triggered after rendering
 
-#### Params:
+#### Params
 * timestamp: _`Object`_
 
 ---

@@ -23,17 +23,10 @@ The convex is a convex polygon [shape](https://github.com/fominvic81/Quark2d/wik
 
 ## Methods
 
-### getWorldNormals([nonCollinear])
+### project(vector, [output])
+
+* vector: _`Vector`_
+* \[output\]: _`Object`_
 
 #### Description
-Returns current normals of the convex
-
-#### Params
-* nonCollinear: `Boolean`
-
----
-
-### getWorldVertices()
-
-#### Description
-Returns current vertices of the convex
+Returns index of the farthest vertex of convex in the given direction (output.index) and dot product of this vertex and given vector (output.value)

@@ -2,7 +2,7 @@
 
 ---
 ## Description
-Shapes describe collision geometry of body
+Shapes describe collision geometry of body, you can add many shapes to body
 
 ## Constructor
 #### Params
@@ -23,20 +23,6 @@ Shapes describe collision geometry of body
     body.addShape(circleShape);
 
 ## Methods
-
-### getWorldPosition()
-
-#### Description
-Returns current position of shape
-
----
-
-### getWorldAngle()
-
-#### Description
-Returns current angle of shape
-
----
 
 ### getBounds()
 

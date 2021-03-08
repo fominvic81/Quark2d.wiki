@@ -5,6 +5,7 @@
 Shapes describe collision geometry of body, you can add many shapes to body
 
 ## Constructor
+
 #### Params
 * \[options\]: _`Object`_
     * \[inertia\]: _`Number`_
@@ -34,47 +35,52 @@ Returns current bounds(AABB) of shape
 
 ### translate(offset)
 
-* offset: _`Vector`_
-
 #### Description
 Translates the shape by a given offset
+
+#### Params
+* offset: _`Vector`_
 
 ---
 
 ### rotate(angle)
 
-* angle: _`Number`_
-
 #### Description
 Rotates the shape by a given angle
+
+#### Params
+* angle: _`Number`_
 
 ---
 
 ### contains(point)
 
-* point: _`Vector`_
-
 #### Description
 Returns true if the shape contains given point or false if not
+
+#### Params
+* point: _`Vector`_
 
 ---
 
 ### getPoint(index)
 
-* index: _`Number`_
-
 #### Description
 Returns the vertex of shape with given index
+
+#### Params
+* index: _`Number`_
 
 ---
 
 ### getNormal(index, output)
 
-* index: _`Number`_
-* output: _`Vector`_
-
 #### Description
 Returns the normal of shape with given index
+
+#### Params
+* index: _`Number`_
+* output: _`Vector`_
 
 
 

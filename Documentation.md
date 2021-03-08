@@ -7,6 +7,7 @@
 * [Shapes](https://github.com/fominvic81/Quark2d/wiki/Shapes-documentation)
     * [Circle]() TODO
     * [Convex](https://github.com/fominvic81/Quark2d/wiki/Convex-documentation)
+    * [Edge]() TODO
 * [Body](https://github.com/fominvic81/Quark2d/wiki/Body-documentation)
 * [Composite]() TODO
 * [Factory]() TODO

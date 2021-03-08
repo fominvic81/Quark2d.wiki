@@ -7,7 +7,7 @@ The convex is a convex polygon [shape](https://github.com/fominvic81/Quark2d/wik
 ---
 
 ## Constructor
-#### Params
+#### Params (extends [Shape](https://github.com/fominvic81/Quark2d/wiki/Shapes-documentation))
 * \[options\]: _`Object`_
     * \[vertices\]: _`Array`_
 

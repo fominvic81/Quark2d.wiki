@@ -2,7 +2,7 @@
 
 ---
 ## Description
-Bodies have position, angle, velocity, mass, area. You can apply forces, impulses and add [shapes](https://github.com/fominvic81/Quark2d/wiki/Shapes-documentation) to bodies. Bodies can be static, or dynamic
+Bodies have position, angle, velocity, mass, area. You can apply forces, impulses and add the [shapes](https://github.com/fominvic81/Quark2d/wiki/Shapes-documentation) to the bodies. Bodies can be static, or dynamic
 
 ---
 

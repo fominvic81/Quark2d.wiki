@@ -7,7 +7,7 @@ The edge is a line [shape](https://github.com/fominvic81/Quark2d/wiki/Shapes-doc
 ---
 
 ## Constructor
-#### Params
+#### Params (extends [Shape](https://github.com/fominvic81/Quark2d/wiki/Shapes-documentation))
 * \[options\]: _`Object`_
     * \[start\]: _`Vector`_
     * \[end\]: _`Vector`_

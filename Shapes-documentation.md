@@ -16,14 +16,6 @@ Shapes describe collision geometry of body, you can add many shapes to body
     * \[frictionStatic\]: _`Number`_
     * \[surfaceVelocity\]: _`Number`_
 
-#### Example
-    // Create new Circle shape
-    let circleShape = new Circle({
-        radius: 0.5,
-    });
-
-    body.addShape(circleShape);
-
 ## Methods
 
 ### getBounds()

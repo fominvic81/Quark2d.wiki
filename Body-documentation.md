@@ -16,8 +16,6 @@ Bodies have position, angle, velocity, mass, area. You can apply forces, impulse
     * \[isStatic\]: _`Boolean`_
     * \[velocityDamping\]: _`Number`_
     * \[fixedRotation\]: _`Boolean`_
-    * \[fixedX\]: _`Boolean`_
-    * \[fixedY\]: _`Boolean`_
 
 
 #### Example

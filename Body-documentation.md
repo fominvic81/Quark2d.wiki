@@ -29,13 +29,20 @@ Bodies have position, angle, velocity, mass, area. You can apply forces, impulse
 
 ## Methods
 
-### update(delta)
+### updateVelocity(delta)
 
 #### Description
-Updates acceleration, velocity and position
+Updates acceleration and velocity of the body
 
 #### Params
 * delta: _`Number`_
+
+---
+
+### updatePosition()
+
+#### Description
+Updates position of the body
 
 ---
 
@@ -135,5 +142,5 @@ Set Sleeping flag to the given value
 #### Example
     body.setSleeping(Sleeping.AWAKE/SLEEPING/READY_FALL_ASLEEP)
 
-// TODO applyForce, applyImpulse, setVelocity, setFixedX/Y/Rotation
+// TODO applyForce, applyImpulse, setVelocity, setFixedRotation
 

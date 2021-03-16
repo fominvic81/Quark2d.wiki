@@ -13,7 +13,6 @@ Shapes describe collision geometry of body, you can add many shapes to body
     * \[filter\]: _`Filter`_
     * \[restitution\]: _`Number`_
     * \[friction\]: _`Number`_
-    * \[frictionStatic\]: _`Number`_
     * \[surfaceVelocity\]: _`Number`_
 
 ## Methods

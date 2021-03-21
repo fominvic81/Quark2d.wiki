@@ -23,14 +23,13 @@ The edge is a line [shape](https://github.com/fominvic81/Quark2d/wiki/Shapes-doc
 
 ## Methods
 
-### project(vector, [output])
+### project(vector)
 
 #### Description
-Returns index of the farthest vertex of edge in the given direction (output.index) and dot product of this vertex and given vector (output.value)
+Returns index of the farthest vertex of edge in the given direction
 
 #### Params
 * vector: _`Vector`_
-* \[output\]: _`Object`_
 
 ---
 

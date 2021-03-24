@@ -10,5 +10,5 @@
     * [Edge](https://github.com/fominvic81/Quark2d/wiki/Edge-documentation)
 * [Body](https://github.com/fominvic81/Quark2d/wiki/Body-documentation)
 * [Composite](https://github.com/fominvic81/Quark2d/wiki/Composite-documentation)
-* [Factory]() TODO
+* [Factory](https://github.com/fominvic81/Quark2d/wiki/Factory-documentation)
 * [Constraint]() TODO

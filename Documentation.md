@@ -9,6 +9,6 @@
     * [Convex](https://github.com/fominvic81/Quark2d/wiki/Convex-documentation)
     * [Edge](https://github.com/fominvic81/Quark2d/wiki/Edge-documentation)
 * [Body](https://github.com/fominvic81/Quark2d/wiki/Body-documentation)
-* [Composite]() TODO
+* [Composite](https://github.com/fominvic81/Quark2d/wiki/Composite-documentation
 * [Factory]() TODO
 * [Constraint]() TODO

@@ -11,7 +11,4 @@
 * [Body](https://github.com/fominvic81/Quark2d/wiki/Body-documentation)
 * [Composite]() TODO
 * [Factory]() TODO
-* Equations:
-    * [DistanceEquation]() TODO
-    * [AngleEquation]() TODO
 * [Constraint]() TODO

@@ -3,7 +3,7 @@
 ## Pages:
 * [Install](#Install)
 * [Usage example](#Usage-example)
-* [Documentation](https://github.com/fominvic81/Quark2d/wiki/Documentation)
+* [Documentation](https://fominvic81.github.io/Quark2d/index.html)
 
 ## Install
 ### Npm

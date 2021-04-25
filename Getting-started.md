@@ -41,7 +41,7 @@ Mouse wheel to zoom.
 
     // Create an empty body
     const circleBody = new Body({
-        position: new Vector(0.5, -2)
+        position: new Vector(0, 9),
     });
 
     // Create a circle shape
@@ -55,13 +55,12 @@ Mouse wheel to zoom.
     // Add the the body to the world
     engine.world.add(circleBody);
 
-    // Create a rounded rectangular body
-    const rectBody = Factory.Body.rectangle(new Vector(0, 0), 0, 1, 1, {}, {
-        radius: 0.1, // Rounding radius. All shapes can have a rounding radius
-    });
-
-    // Add the the rect body to the world
-    engine.world.add(rectBody);
+    // Create boxes
+    for (let i = 0; i < 8; ++i) {
+        for (let j = 0; j < 5; ++j) {
+            engine.world.add(Factory.Body.rectangle(new Vector(i - 3.5, j), 0, 0.8, 0.8, {}, {radius: 0.05}));
+        }
+    }
 
     // Create an empty static body
     const ground = new Body({

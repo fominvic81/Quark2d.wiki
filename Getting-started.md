@@ -24,7 +24,7 @@ Mouse wheel to zoom.
         Render,
         Runner,
         Vector,
-        MouseConstraint,
+        MouseJoint,
         Body,
         BodyType,
         Circle,
@@ -86,22 +86,21 @@ Mouse wheel to zoom.
     engine.world.add(ground);
 
     // Create a render
-    const render = new Render(engine, {
-        element: document.body,
+    const render = new Render(engine, document.body, {
         width: 800,
         height: 600,
     });
 
-    // Create a mouse constraint
-    const mouseConstraint = new MouseConstraint(engine, render.mouse);
+    // Create a mouse joint
+    const mouseJoint = new MouseJoint(engine, render.mouse);
 
     // Create a runner
     const runner = new Runner();
-    runner.events.on('update', (ts) => {
-        engine.update(ts);
-    })
-    runner.events.on('render', (ts) => {
-        render.step(ts);
+    runner.on('update', (timestamp) => {
+        engine.update(timestamp);
+    });
+    runner.on('render', (timestamp) => {
+        render.update(timestamp);
     });
 
     // Run the runner
